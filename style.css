@@ -329,6 +329,8 @@ p { margin: 0 0 1.25em; }
 .archive-source [id] { scroll-margin-top: calc(var(--nav-height) + 22px); }
 .archive-source a { text-decoration: underline; }
 .archive-source img { width: auto; max-width: 100%; max-height: 560px; height: auto; margin: 22px auto; object-fit: contain; }
+.archive-source .activity-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: min(100%, 746px); margin: 22px auto; }
+.archive-source .activity-photo-grid img { width: 100%; max-height: none; aspect-ratio: 4 / 3; margin: 0; object-fit: contain; }
 .archive-source iframe { display: block; width: 100%; max-width: 100%; min-height: 360px; margin: 26px 0; border: 0; }
 .archive-media { width: min(100%, 640px); margin: 26px auto; }
 .archive-source .archive-media iframe { margin: 0; }
